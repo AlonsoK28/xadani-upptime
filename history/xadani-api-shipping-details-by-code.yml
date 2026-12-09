@@ -1,7 +1,7 @@
 url: https://www.xadani.com.mx/api/v2/checkout/shipping-details-by-zip-code/01010
 status: down
-code: 200
+code: 403
 responseTime: 157
-lastUpdated: 2026-12-08T08:04:59.521Z
+lastUpdated: 2026-12-09T07:31:06.190Z
 startTime: 2026-03-29T23:13:15.757Z
 generator: Upptime <https://github.com/upptime/upptime>

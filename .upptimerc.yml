@@ -204,6 +204,11 @@ sites:
     url: https://barreras-vehiculares.mx
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
 
+  - name: barreras-vehiculares-cotizador
+    url: https://barreras-vehiculares.mx/cotizador-barreras/
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
+    __dangerous__body_down_if_text_missing: "<title>Cotizador de barreras vehiculares | Barreras Vehiculares</title>"
+
   - name: barreras-vehiculares-api
     url: https://barreras-vehiculares.mx/api/producto/barreras
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png

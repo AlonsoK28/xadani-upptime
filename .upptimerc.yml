@@ -227,6 +227,51 @@ sites:
     - "x-heart-beat: $BARRERAS_VEHICULARES_DOMAIN_SECRET"
     - "Content-Type: application/json"
 
+  - name: barreras-vehiculares.mx-barreras-vehiculares
+    url: https://barreras-vehiculares.mx/barreras-vehiculares/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
+    __dangerous__body_down_if_text_missing: "<title>Barreras vehiculares automáticas 🚧🚘| Compra en línea ✓</title>"
+
+  - name: barreras-vehiculares.mx-kit-de-barreras-vehiculares
+    url: https://barreras-vehiculares.mx/kit-de-barreras-vehiculares/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
+    __dangerous__body_down_if_text_missing: "<title>Kits de barreras vehiculares 🚧🚦 | Compra en línea</title>"
+
+  - name: barreras-vehiculares.mx-accesorios-barreras-vehiculares
+    url: https://barreras-vehiculares.mx/accesorios-barreras-vehiculares/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
+    __dangerous__body_down_if_text_missing: "<title>Accesorios para barreras vehiculares 🛡️| Compra en línea 🚧</title>"
+
+  - name: barreras-vehiculares.mx-topes-picos-reductores
+    url: https://barreras-vehiculares.mx/topes-picos-reductores/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
+    __dangerous__body_down_if_text_missing: "<title>Topes, picos y reductores vehiculares 🚧 | Compra en línea 🚧🚦</title>"
+
+  - name: barreras-vehiculares.mx-acceso-vehicular
+    url: https://barreras-vehiculares.mx/acceso-vehicular/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
+    __dangerous__body_down_if_text_missing: "<title>Control de Acceso Vehicular ✅🚧| Equipos y Soluciones de Estacionamientos 🚦</title>"
+
+  - name: barreras-vehiculares.mx-lectoras-y-tarjetas-uhf-y-rfid
+    url: https://barreras-vehiculares.mx/lectoras-y-tarjetas-uhf-y-rfid/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
+    __dangerous__body_down_if_text_missing: "<title>Lectoras y Tarjetas UHF y RFID para acceso vehicular 📡 | Compra en línea</title>"
+
+  - name: barreras-vehiculares.mx-pilonas-bolardos-vehiculares
+    url: https://barreras-vehiculares.mx/pilonas-bolardos-vehiculares/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
+    __dangerous__body_down_if_text_missing: "<title>Pilonas o bolardos para control vehicular ⛔| Compra en línea</title>"
+
+  - name: barreras-vehiculares.mx-semaforos-radares-senalizacion
+    url: https://barreras-vehiculares.mx/semaforos-radares-senalizacion/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
+    __dangerous__body_down_if_text_missing: "<title>Semáforos, radares y señalización vehicular  🚦 | Compra en línea 📡🚦</title>"
+
+  - name: barreras-vehiculares.mx-barreras-vehiculares-y-kits
+    url: https://barreras-vehiculares.mx/barreras-vehiculares-y-kits/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
+    __dangerous__body_down_if_text_missing: "<title>Barreras vehiculares y kits | Compra en línea 🔐</title>"
+
   - name: barreras-vehiculares-product-1
     url: https://barreras-vehiculares.mx/barrera-vehicular-automatica-gard8-para-mastil-de-hasta-7-metros-came/p
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png

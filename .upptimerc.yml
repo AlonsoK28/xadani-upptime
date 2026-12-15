@@ -160,11 +160,56 @@ sites:
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
     __dangerous__body_down_if_text_missing: "<title>Crea tu tienda online: La mejor plataforma de eCommerce</title>"
   
-  - name: xadani-list-1
-    url: https://www.xadani.com.mx/caja-transparente/l
+  - name: xadani-list-cajas-de-plastico
+    url: https://xadani.com.mx/cajas-de-plastico/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
-    __dangerous__body_down_if_text_missing: "<title>Cajas de Plástico Transparente | CATALOGO STERILITE 🥉🤩📦</title>"
-  
+    __dangerous__body_down_if_text_missing: "<title>Cajas de Plástico ✔️ Sterilite</title>"
+
+  - name: xadani-list-papeleras
+    url: https://xadani.com.mx/papeleras/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
+    __dangerous__body_down_if_text_missing: "<title>Papeleras | Sterilite Productos de Manejo de Residuos ✔️</title>"
+
+  - name: xadani-list-oficina
+    url: https://xadani.com.mx/oficina/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
+    __dangerous__body_down_if_text_missing: "<title>Oficina | Sterilite Organiza y Optimiza tu Espacio en la Oficina</title>"
+
+  - name: xadani-list-cocina
+    url: https://xadani.com.mx/cocina/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
+    __dangerous__body_down_if_text_missing: "<title>Cocina | Sterilite Organizadores de Cocina 🥉🤩</title>"
+
+  - name: xadani-list-almacenamiento
+    url: https://xadani.com.mx/almacenamiento/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
+    __dangerous__body_down_if_text_missing: "<title>Almacenamiento 🥉Sterilite Soluciones de Espacio y Organización</title>"
+
+  - name: xadani-list-cestas-canastas
+    url: https://xadani.com.mx/cestas-canastas/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
+    __dangerous__body_down_if_text_missing: "<title>Cestas o Canastas de Plástico de Almacenamiento. 🥇Compra los Mejores modelos de Sterilite 🥇</title>"
+
+  - name: xadani-list-totes
+    url: https://xadani.com.mx/totes/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
+    __dangerous__body_down_if_text_missing: "<title>Cajas Totes Sterilite: 🥉 La Solución De Almacenaje y organización</title>"
+
+  - name: xadani-list-caja-pequena
+    url: https://xadani.com.mx/caja-pequena/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
+    __dangerous__body_down_if_text_missing: "<title>Cajas Pequeñas. 🥇Compra los Mejores modelos de Sterilite 🥇</title>"
+
+  - name: xadani-list-cajas-almacenaje
+    url: https://xadani.com.mx/cajas-almacenaje/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
+    __dangerous__body_down_if_text_missing: "<title>Cajas de almacenamiento. 🥇Compra la Mejor Marca Sterilite 🥇</title>"
+
+  - name: xadani-list-cajoneras-carros-torres
+    url: https://xadani.com.mx/cajoneras-carros-torres/l
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
+    __dangerous__body_down_if_text_missing: "<title>Cajoneras, Carros y Torres de Plástico Sterilite: 🥉 Soluciones de almacenaje</title>"
+
   - name: xadani-cotizacion
     url: https://www.xadani.com.mx/cotizacion.html
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
@@ -227,47 +272,47 @@ sites:
     - "x-heart-beat: $BARRERAS_VEHICULARES_DOMAIN_SECRET"
     - "Content-Type: application/json"
 
-  - name: barreras-vehiculares.mx-barreras-vehiculares
+  - name: barreras-vehiculares-list-barreras-vehiculares
     url: https://barreras-vehiculares.mx/barreras-vehiculares/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
     __dangerous__body_down_if_text_missing: "<title>Barreras vehiculares automáticas 🚧🚘| Compra en línea ✓</title>"
 
-  - name: barreras-vehiculares.mx-kit-de-barreras-vehiculares
+  - name: barreras-vehiculares-list-kit-de-barreras-vehiculares
     url: https://barreras-vehiculares.mx/kit-de-barreras-vehiculares/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
     __dangerous__body_down_if_text_missing: "<title>Kits de barreras vehiculares 🚧🚦 | Compra en línea</title>"
 
-  - name: barreras-vehiculares.mx-accesorios-barreras-vehiculares
+  - name: barreras-vehiculares-list-accesorios-barreras-vehiculares
     url: https://barreras-vehiculares.mx/accesorios-barreras-vehiculares/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
     __dangerous__body_down_if_text_missing: "<title>Accesorios para barreras vehiculares 🛡️| Compra en línea 🚧</title>"
 
-  - name: barreras-vehiculares.mx-topes-picos-reductores
+  - name: barreras-vehiculares-list-topes-picos-reductores
     url: https://barreras-vehiculares.mx/topes-picos-reductores/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
     __dangerous__body_down_if_text_missing: "<title>Topes, picos y reductores vehiculares 🚧 | Compra en línea 🚧🚦</title>"
 
-  - name: barreras-vehiculares.mx-acceso-vehicular
+  - name: barreras-vehiculares-list-acceso-vehicular
     url: https://barreras-vehiculares.mx/acceso-vehicular/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
     __dangerous__body_down_if_text_missing: "<title>Control de Acceso Vehicular ✅🚧| Equipos y Soluciones de Estacionamientos 🚦</title>"
 
-  - name: barreras-vehiculares.mx-lectoras-y-tarjetas-uhf-y-rfid
+  - name: barreras-vehiculares-list-lectoras-y-tarjetas-uhf-y-rfid
     url: https://barreras-vehiculares.mx/lectoras-y-tarjetas-uhf-y-rfid/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
     __dangerous__body_down_if_text_missing: "<title>Lectoras y Tarjetas UHF y RFID para acceso vehicular 📡 | Compra en línea</title>"
 
-  - name: barreras-vehiculares.mx-pilonas-bolardos-vehiculares
+  - name: barreras-vehiculares-list-pilonas-bolardos-vehiculares
     url: https://barreras-vehiculares.mx/pilonas-bolardos-vehiculares/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
     __dangerous__body_down_if_text_missing: "<title>Pilonas o bolardos para control vehicular ⛔| Compra en línea</title>"
 
-  - name: barreras-vehiculares.mx-semaforos-radares-senalizacion
+  - name: barreras-vehiculares-list-semaforos-radares-senalizacion
     url: https://barreras-vehiculares.mx/semaforos-radares-senalizacion/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
     __dangerous__body_down_if_text_missing: "<title>Semáforos, radares y señalización vehicular  🚦 | Compra en línea 📡🚦</title>"
 
-  - name: barreras-vehiculares.mx-barreras-vehiculares-y-kits
+  - name: barreras-vehiculares-list-barreras-vehiculares-y-kits
     url: https://barreras-vehiculares.mx/barreras-vehiculares-y-kits/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
     __dangerous__body_down_if_text_missing: "<title>Barreras vehiculares y kits | Compra en línea 🔐</title>"

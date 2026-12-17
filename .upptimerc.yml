@@ -210,6 +210,11 @@ sites:
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
     __dangerous__body_down_if_text_missing: "<title>Cajoneras, Carros y Torres de Plástico Sterilite: 🥉 Soluciones de almacenaje</title>"
 
+  - name: xadani-cotizador
+    url: https://xadani.com.mx/cotizador-cajas/
+    icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
+    __dangerous__body_down_if_text_missing: "<title>Cotizador de cajas de plástico | Xadani</title>"
+
   - name: xadani-cotizacion
     url: https://www.xadani.com.mx/cotizacion.html
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico

@@ -1,7 +1,7 @@
 url: $XADANI_EMAIL_ENDPOINT
-status: down
-code: 403
-responseTime: 389
-lastUpdated: 2026-12-17T01:17:12.301Z
+status: up
+code: 200
+responseTime: 155
+lastUpdated: 2026-12-17T03:04:10.633Z
 startTime: 2023-11-22T19:43:18.907Z
 generator: Upptime <https://github.com/upptime/upptime>

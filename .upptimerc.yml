@@ -130,7 +130,7 @@ sites:
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
     __dangerous__body_down_if_text_missing: "<title>Dispensador de doble cámara</title>"
   
-  - name: xadani-product-by-code
+  - name: xadani-product-by-code-3934
     url: https://xadani.com.mx/3934/code
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1734548123/assets/favicon/xadani/xadani-3.0.ico
     __dangerous__body_down_if_text_missing: "<title>Caja hermética Sterilite de 51 litros resistente al agua y al polvo IP68</title>"
@@ -331,8 +331,8 @@ sites:
     url: https://barreras-vehiculares.mx/barrera-vehicular-came-alto-rendimiento-con-brazo-de-hasta-4-mts/p
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
     __dangerous__body_down_if_text_missing: "<title>Barrera Vehicular  CAME Alto Rendimiento con Brazo de Hasta 4 Mts</title>"
-  
-  - name: barreras-vehiculares-product-by-code
+
+  - name: barreras-vehiculares-product-by-code-366002208
     url: https://barreras-vehiculares.mx/366002208/code
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1556505787/assets/favicon/barreras-vehiculares/icono-control-de-acceso-vehicular.png
     __dangerous__body_down_if_text_missing: "<title>Brazo de 4 mts Redondo con Sistema de Abatimiento por Colisión para Barreras Hikvision DS-TMG320, Evita Quebradura por Colisión</title>"

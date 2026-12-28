@@ -325,9 +325,9 @@ sites:
     __dangerous__body_down_if_text_missing: "<title>Complete su compra de 4 productos</title>"
 
   - name: tiendasterilite-order-details
-    url: https://tiendasterilite.xadani.com.mx/v2/order-details/pi_3SQGuWPA8RIEn4T31Y9oW0wQ
+    url: https://tiendasterilite.xadani.com.mx/v2/order-details/5a8e83ed-f1d0-40ed-89f2-b60489d557cb
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
-    __dangerous__body_down_if_text_missing: "<title>Estimado/a c alonso c ortega falló el pago de su pedido #257586 del 06-11-2025 a las 00:18 AM</title>"
+    __dangerous__body_down_if_text_missing: "<title>Información de su pedido #262856 del 19-12-2026</title>"
 
   - name: tiendasterilite-stripe-webhook
     url: https://tiendasterilite.xadani.com.mx/webhook-stripe

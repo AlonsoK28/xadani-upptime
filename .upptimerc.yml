@@ -410,7 +410,7 @@ sites:
   - name: tiendasterilite-cotizador
     url: https://tiendasterilite.xadani.com.mx/cotizador-cajas/
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
-    __dangerous__body_down_if_text_missing: "<title>Cotizador de cajas de plástico | Xadani</title>"
+    __dangerous__body_down_if_text_missing: "<title>Cotizador de cajas de plástico | Tienda Sterilite</title>"
 
   - name: tiendasterilite-cotizacion
     url: https://tiendasterilite.xadani.com.mx/cotizacion.html

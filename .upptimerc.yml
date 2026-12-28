@@ -264,7 +264,7 @@ sites:
     method: POST
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     headers:
-    - "Origin: https://tiendasterilite.xadani.com.mx"
+    - "Origin: $TIENDASTERILITE_ORIGIN"
     - "x-secret: $TIENDASTERILITE_API_SECRET-$TIENDASTERILITE_DOMAIN_SECRET"
     - "x-token: $TIENDASTERILITE_API_TOKEN-$TIENDASTERILITE_DOMAIN_SECRET"
     - "Content-Type: application/json"
@@ -348,7 +348,7 @@ sites:
     method: POST
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     headers:
-    - "Origin: https://tiendasterilite.xadani.com.mx"
+    - "Origin: $TIENDASTERILITE_ORIGIN"
     - "x-secret: $TIENDASTERILITE_API_SECRET-$TIENDASTERILITE_DOMAIN_SECRET"
     - "x-token: $TIENDASTERILITE_API_TOKEN-$TIENDASTERILITE_DOMAIN_SECRET"
     - "Content-Type: application/json"

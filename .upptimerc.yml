@@ -377,11 +377,10 @@ sites:
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Caja hermética Sterilite de 51 litros resistente al agua y al polvo IP68</title>"
 
-
   - name: tiendasterilite-list-cajas-de-plastico
     url: https://tiendasterilite.xadani.com.mx/cajas-de-plastico/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
-    __dangerous__body_down_if_text_missing: "<title>Cajas de Plástico ✔️ Sterilite</title>"
+    __dangerous__body_down_if_text_missing: "<title>Cajas de plástico Sterilite para organizar tu hogar</title>"
 
   - name: tiendasterilite-list-guia-cajas-sterilite
     url: https://tiendasterilite.xadani.com.mx/guia-cajas-sterilite/l
@@ -401,12 +400,12 @@ sites:
   - name: tiendasterilite-list-papeleras
     url: https://tiendasterilite.xadani.com.mx/papeleras/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
-    __dangerous__body_down_if_text_missing: "<title>Papeleras | Sterilite Productos de Manejo de Residuos ✔️</title>"
+    __dangerous__body_down_if_text_missing: "<title>Papeleros archivos - tiendasterilite.com</title>"
 
   - name: tiendasterilite-list-oficina
     url: https://tiendasterilite.xadani.com.mx/oficina/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
-    __dangerous__body_down_if_text_missing: "<title>Oficina | Sterilite Organiza y Optimiza tu Espacio en la Oficina</title>"
+    __dangerous__body_down_if_text_missing: "<title>Oficina archivos - tiendasterilite.com</title>"
 
   - name: tiendasterilite-cotizador
     url: https://tiendasterilite.xadani.com.mx/cotizador-cajas/

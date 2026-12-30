@@ -252,11 +252,11 @@ sites:
     
   # Tienda Sterilite
   - name: tiendasterilite
-    url: https://tiendasterilite.xadani.com.mx
+    url: https://tiendasterilite.com
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
 
   - name: tiendasterilite-api
-    url: https://tiendasterilite.xadani.com.mx/api/producto/cajas%20de%20plastico
+    url: https://tiendasterilite.com/api/producto/cajas%20de%20plastico
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
 
   - name: tiendasterilite-email
@@ -271,80 +271,80 @@ sites:
     body: "{}"
 
   - name: tiendasterilite-stripe-create-checkout
-    url: https://tiendasterilite.xadani.com.mx/create-checkout-stripe
+    url: https://tiendasterilite.com/create-checkout-stripe
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     headers:
     - "x-heart-beat: $TIENDASTERILITE_DOMAIN_SECRET"
     - "Content-Type: application/json"
 
   - name: tiendasterilite-stripe-create-payment-intent
-    url: https://tiendasterilite.xadani.com.mx/create-payment-intent
+    url: https://tiendasterilite.com/create-payment-intent
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     headers:
     - "x-heart-beat: $TIENDASTERILITE_DOMAIN_SECRET"
     - "Content-Type: application/json"
 
   - name: tiendasterilite-checkout-form
-    url: https://tiendasterilite.xadani.com.mx/checkout
+    url: https://tiendasterilite.com/checkout
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Complete su compra | Tiendasterilite Checkout</title>"
 
   - name: tiendasterilite-checkout-form-by-id-with-quantity
-    url: https://tiendasterilite.xadani.com.mx/checkout-product/contenedor-mediano/10/
+    url: https://tiendasterilite.com/checkout-product/contenedor-mediano/10/
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Complete su compra de Sterilite Contenedor abierto mediano Transparente · 10 unidades</title>"
 
   - name: tiendasterilite-checkout-form-by-id-with-quantity-variant
-    url: https://tiendasterilite.xadani.com.mx/checkout-product/contenedor-mediano/10
+    url: https://tiendasterilite.com/checkout-product/contenedor-mediano/10
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Complete su compra de Sterilite Contenedor abierto mediano Transparente · 10 unidades</title>"
 
   - name: tiendasterilite-checkout-form-by-id-product-1
-    url: https://tiendasterilite.xadani.com.mx/checkout-product/caja-broches/
+    url: https://tiendasterilite.com/checkout-product/caja-broches/
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Complete su compra de Caja de broches 5.7 Litros. 35.9x19.4x12.4 cm. 12pz -1492</title>"
 
   - name: tiendasterilite-checkout-form-by-id-product-1-variant
-    url: https://tiendasterilite.xadani.com.mx/checkout-product/caja-broches
+    url: https://tiendasterilite.com/checkout-product/caja-broches
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Complete su compra de Caja de broches 5.7 Litros. 35.9x19.4x12.4 cm. 12pz -1492</title>"
 
   - name: tiendasterilite-checkout-form-by-id-product-2
-    url: https://tiendasterilite.xadani.com.mx/checkout-product/caja-industrial-de-almacenamiento/
+    url: https://tiendasterilite.com/checkout-product/caja-industrial-de-almacenamiento/
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Complete su compra de Caja Industrial de Plástico Sterilite 144 Litros (38 Gal), con Tapa a Presión, Apilable y de Uso Rudo. - 5067 - Paq. 4 piezas</title>"
 
   - name: tiendasterilite-checkout-form-by-code
-    url: https://tiendasterilite.xadani.com.mx/checkout-products/18/21/22/3/
+    url: https://tiendasterilite.com/checkout-products/18/21/22/3/
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Complete su compra de 4 productos</title>"
 
   - name: tiendasterilite-checkout-form-by-code-variant
-    url: https://tiendasterilite.xadani.com.mx/checkout-products/18/21/22/3
+    url: https://tiendasterilite.com/checkout-products/18/21/22/3
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Complete su compra de 4 productos</title>"
 
   - name: tiendasterilite-order-details
-    url: https://tiendasterilite.xadani.com.mx/v2/order-details/5a8e83ed-f1d0-40ed-89f2-b60489d557cb
+    url: https://tiendasterilite.com/v2/order-details/5a8e83ed-f1d0-40ed-89f2-b60489d557cb
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Información de su pedido #262856 del 19-12-2026</title>"
 
   - name: tiendasterilite-stripe-webhook
-    url: https://tiendasterilite.xadani.com.mx/webhook-stripe
+    url: https://tiendasterilite.com/webhook-stripe
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     headers:
     - "x-heart-beat: $TIENDASTERILITE_DOMAIN_SECRET"
     - "Content-Type: application/json"
 
   - name: tiendasterilite-admin-api-batch
-    url: https://tiendasterilite.xadani.com.mx/modulos/controller/api/v2/batch.php
+    url: https://tiendasterilite.com/modulos/controller/api/v2/batch.php
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     headers:
     - "x-heart-beat: $TIENDASTERILITE_DOMAIN_SECRET"
     - "Content-Type: application/json"
 
   - name: tiendasterilite-api-shipping-details-by-code
-    url: https://tiendasterilite.xadani.com.mx/api/v2/checkout/shipping-details-by-zip-code/01010
+    url: https://tiendasterilite.com/api/v2/checkout/shipping-details-by-zip-code/01010
     method: POST
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     headers:
@@ -356,89 +356,89 @@ sites:
     __dangerous__body_down_if_text_missing: '"success": "true"'
 
   - name: tiendasterilite-admin-api-keywords
-    url: https://tiendasterilite.xadani.com.mx/modulos/controller/api/v2/keywords.php
+    url: https://tiendasterilite.com/modulos/controller/api/v2/keywords.php
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     headers:
     - "x-heart-beat: $TIENDASTERILITE_DOMAIN_SECRET"
     - "Content-Type: application/json"
 
   - name: tiendasterilite-product-1
-    url: https://tiendasterilite.xadani.com.mx/caja-broches/p/
+    url: https://tiendasterilite.com/caja-broches/p/
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Caja de broches 5.7 Litros. 35.9x19.4x12.4 cm. 12pz -1492</title>"
 
   - name: tiendasterilite-product-2
-    url: https://tiendasterilite.xadani.com.mx/caja-industrial-de-almacenamiento/p/
+    url: https://tiendasterilite.com/caja-industrial-de-almacenamiento/p/
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Caja Industrial de Plástico Sterilite 144 Litros (38 Gal), con Tapa a Presión, Apilable y de Uso Rudo. - 5067 - Paq. 4 piezas</title>"
 
   - name: tiendasterilite-product-by-code-3934
-    url: https://tiendasterilite.xadani.com.mx/3934/code
+    url: https://tiendasterilite.com/3934/code
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Caja hermética Sterilite de 51 litros resistente al agua y al polvo IP68</title>"
 
   - name: tiendasterilite-list-cajas-de-plastico
-    url: https://tiendasterilite.xadani.com.mx/cajas-de-plastico/l
+    url: https://tiendasterilite.com/cajas-de-plastico/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Cajas de plástico Sterilite para organizar tu hogar</title>"
 
   - name: tiendasterilite-list-guia-cajas-sterilite
-    url: https://tiendasterilite.xadani.com.mx/guia-cajas-sterilite/l
+    url: https://tiendasterilite.com/guia-cajas-sterilite/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>¿Cuál caja Sterilite elegir? Guía por tamaños y usos</title>"
 
   - name: tiendasterilite-list-sterilite-regreso-a-clases
-    url: https://tiendasterilite.xadani.com.mx/sterilite-regreso-a-clases/l
+    url: https://tiendasterilite.com/sterilite-regreso-a-clases/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Cajas Sterilite para el regreso a clases</title>"
 
   - name: tiendasterilite-list-cajas-sterilite-en-cancun
-    url: https://tiendasterilite.xadani.com.mx/cajas-sterilite-en-cancun/l
+    url: https://tiendasterilite.com/cajas-sterilite-en-cancun/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Cajas Sterilite en Cancún | Organizadores para tu hogar</title>"
 
   - name: tiendasterilite-list-papeleras
-    url: https://tiendasterilite.xadani.com.mx/papeleras/l
+    url: https://tiendasterilite.com/papeleras/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Papeleros archivos - tiendasterilite.com</title>"
 
   - name: tiendasterilite-list-oficina
-    url: https://tiendasterilite.xadani.com.mx/oficina/l
+    url: https://tiendasterilite.com/oficina/l
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Oficina archivos - tiendasterilite.com</title>"
 
   - name: tiendasterilite-cotizador
-    url: https://tiendasterilite.xadani.com.mx/cotizador-cajas/
+    url: https://tiendasterilite.com/cotizador-cajas/
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Cotizador de cajas de plástico | Tienda Sterilite</title>"
 
   - name: tiendasterilite-cotizacion
-    url: https://tiendasterilite.xadani.com.mx/cotizacion.html
+    url: https://tiendasterilite.com/cotizacion.html
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Tienda Sterilite | Pídenos una cotización</title>"
 
   - name: tiendasterilite-contacto
-    url: https://tiendasterilite.xadani.com.mx/contacto.html
+    url: https://tiendasterilite.com/contacto.html
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Tienda Sterilite | Haznos llegar tu opinión</title>"
 
   - name: tiendasterilite-categoria
-    url: https://tiendasterilite.xadani.com.mx/categoria/hogar/pagina1.html
+    url: https://tiendasterilite.com/categoria/hogar/pagina1.html
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Tienda Sterilite | Categoría de Hogar</title>"
 
   - name: tiendasterilite-subcategoria
-    url: https://tiendasterilite.xadani.com.mx/subcategoria/almacenamiento/pagina1.html
+    url: https://tiendasterilite.com/subcategoria/almacenamiento/pagina1.html
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Tienda Sterilite | Subcategoría de Almacenamiento</title>"
 
   - name: tiendasterilite-search
-    url: https://tiendasterilite.xadani.com.mx/search?q=caja+de+plastico
+    url: https://tiendasterilite.com/search?q=caja+de+plastico
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Tienda Sterilite | Resultados para su búsqueda de caja de plastico</title>"
 
   - name: tiendasterilite-marca
-    url: https://tiendasterilite.xadani.com.mx/marca/sterilite/pagina1.html
+    url: https://tiendasterilite.com/marca/sterilite/pagina1.html
     icon: https://res.cloudinary.com/xadani-mexico/image/upload/v1797297838/assets/favicon/tiendasterilite/favicon-192.png
     __dangerous__body_down_if_text_missing: "<title>Sterilite en Tienda Sterilite</title>"
 

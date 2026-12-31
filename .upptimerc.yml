@@ -110,8 +110,7 @@ sites:
     - "x-secret: $XADANI_API_SECRET-$XADANI_DOMAIN_SECRET"
     - "x-token: $XADANI_API_TOKEN-$XADANI_DOMAIN_SECRET"
     - "Content-Type: application/json"
-    body: "{}"
-    __dangerous__body_down_if_text_missing: '"success": "true"'
+    __dangerous__body_down_if_text_missing: '"success":"true"'
 
   - name: xadani-admin-api-keywords
     url: https://www.xadani.com.mx/modulos/controller/api/v2/keywords.php
@@ -352,8 +351,7 @@ sites:
     - "x-secret: $TIENDASTERILITE_API_SECRET-$TIENDASTERILITE_DOMAIN_SECRET"
     - "x-token: $TIENDASTERILITE_API_TOKEN-$TIENDASTERILITE_DOMAIN_SECRET"
     - "Content-Type: application/json"
-    body: "{}"
-    __dangerous__body_down_if_text_missing: '"success": "true"'
+    __dangerous__body_down_if_text_missing: '"success":"true"'
 
   - name: tiendasterilite-admin-api-keywords
     url: https://tiendasterilite.com/modulos/controller/api/v2/keywords.php
